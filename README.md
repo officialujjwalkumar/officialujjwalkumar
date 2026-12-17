@@ -1,13 +1,13 @@
 # Hi, I'm Ujjwal Kumar
 
-Founder of **Xenax Cloud**. From Bhagalpur, Bihar, I run a small AI-first agency: websites, SEO and automation for small businesses in India, kept running by a team of AI agents that I supervise.
+From Bhagalpur, Bihar, I run a small AI-first agency: websites, SEO and automation for small businesses in India, kept running by a team of AI agents that I supervise.
 
 ## What I'm building
 
 - **Saarthi, an AI office.** My own control room (Flutter app plus Node.js back end) where AI "employees" pick up tasks, write, check, publish and report. A human approval step sits before anything goes live, and every task leaves a proof link. It runs 24x7 on two servers (Windows for heavy work, Linux for automation).
 - **Agency automation.** Scheduled agents for SEO checks, content refresh, social posting, site monitoring and daily reports, built on n8n, Node.js and a pool of LLMs with Claude as the main brain.
 - **YouTube engines.** Code-only video pipelines: 3D scenes rendered with three.js in headless Chrome, narrated Shorts with word-synced captions, and an uploader with a guard that checks each channel's quality bar.
-- **[Xenax Cloud](https://xenaxcloud.com).** Web hosting and VPS brand, with its own blog and landing pages.
+- **Xenax Cloud** (work project). Web hosting and VPS brand: I build and run its site, blog, landing pages and marketing automation.
 - **Websites.** WordPress and WooCommerce stores, Laravel apps when custom logic is needed, and fast static or React sites.
 
 ## Stack
@@ -42,4 +42,4 @@ Founder of **Xenax Cloud**. From Bhagalpur, Bihar, I run a small AI-first agency
 
 ## Contact
 
-Website: [xenaxcloud.com](https://xenaxcloud.com) · X: [@ujjwalkumarcom](https://x.com/ujjwalkumarcom)
+X: [@ujjwalkumarcom](https://x.com/ujjwalkumarcom)
